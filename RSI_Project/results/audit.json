@@ -1,0 +1,11 @@
+{
+  "epochs_checked": 50,
+  "reduce_epochs": [
+    17,
+    22,
+    26,
+    30
+  ],
+  "next_epoch_lr_checked": 49,
+  "optimizer_steps_per_group": 1000
+}

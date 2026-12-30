@@ -1,0 +1,35 @@
+{
+  "config": {
+    "seed": 42,
+    "epochs": 50,
+    "batch_size": 64,
+    "hidden": 64,
+    "lr": 0.12,
+    "momentum": 0.9,
+    "patience": 4,
+    "loss_delta": 0.005,
+    "acc_delta": 0.005,
+    "factor": 0.5,
+    "min_lr": 0.0075,
+    "test_fraction": 0.15,
+    "val_fraction": 0.15,
+    "stability_window": 10
+  },
+  "python": "3.12.16",
+  "os": "Windows-11-10.0.26100-SP0",
+  "device": "cpu",
+  "torch_cuda_available": false,
+  "threads": 1,
+  "versions": {
+    "torch": "2.6.0",
+    "numpy": "2.2.4",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.10.1",
+    "scipy": "1.18.1"
+  },
+  "split_sizes": {
+    "train": 1257,
+    "val": 270,
+    "test": 270
+  }
+}

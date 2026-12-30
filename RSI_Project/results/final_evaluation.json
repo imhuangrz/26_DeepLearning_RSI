@@ -1,0 +1,35 @@
+{
+  "checkpoint": "final_epoch",
+  "initial_sha256": "1015abbf0810f597dbe594a0b429a6972515561432a5551e54c1200b9843c5e6",
+  "order_sha256": "d06994090e8e86f3b0d48226bca77e2b52b3153b9d08d03c5f54b3ad03dd35fd",
+  "models": [
+    {
+      "group": "baseline",
+      "epoch": 50,
+      "test_correct": 263,
+      "test_count": 270,
+      "test_acc": 0.9740740740740741,
+      "test_loss": 0.10462255030870438,
+      "final_val_acc": 0.9555555555555556,
+      "final_val_loss": 0.14286784827709198,
+      "final_lr": "0.12",
+      "tail_val_loss_std": 0.002322253089104681,
+      "reductions": 0,
+      "optimizer_steps": "1000"
+    },
+    {
+      "group": "rsi",
+      "epoch": 50,
+      "test_correct": 261,
+      "test_count": 270,
+      "test_acc": 0.9666666666666667,
+      "test_loss": 0.09659650176763535,
+      "final_val_acc": 0.9481481481481482,
+      "final_val_loss": 0.1417047083377838,
+      "final_lr": "0.0075",
+      "tail_val_loss_std": 0.00039469034290693587,
+      "reductions": 4,
+      "optimizer_steps": "1000"
+    }
+  ]
+}
